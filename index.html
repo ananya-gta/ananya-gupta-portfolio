@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ananya Gupta — Portfolio</title>
+  <meta name="description" content="Ananya Gupta — Software Engineer, Backend & Applied AI. Go, Java, Python, AWS, Claude API, MCP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:wght@800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%23d4687f' stroke='%232b2222' stroke-width='2'/><path d='M6 12c6 4 14-4 20 2M5 18c7 4 15-4 22 1' stroke='%232b2222' fill='none' stroke-width='1.5'/></svg>" />
+</head>
+<body>
+
+<!-- the yarn thread: from the ball in the hero down to the portrait in "about" (drawn by script.js) -->
+<svg class="yarn-thread" id="yarnThread" aria-hidden="true"></svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <a href="#top" class="logo" aria-label="Ananya Gupta, back to top">ananya<span>.</span></a>
+  <nav class="nav" id="siteNav" aria-label="Main">
+    <a href="#about">about</a>
+    <a href="#journey">journey</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#blog">blog</a>
+    <a href="#connect" class="nav-cta">let's talk</a>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ 01 · HERO ============ -->
+<section class="hero" id="top" aria-label="Ananya Gupta — portfolio">
+  <svg class="hero-svg hero-svg--wide" viewBox="0 0 2430 1374" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="hero-title">
+    <title id="hero-title">Ananya Gupta — Portfolio. Backend &amp; Applied AI.</title>
+
+    <!-- thin decorative threads -->
+    <g fill="none" stroke="#e08a9b" stroke-width="3" stroke-linecap="round">
+      <path d="M1295,-5 C1370,45 1460,75 1555,75 C1660,75 1760,40 1845,-5"/>
+      <path d="M2440,30 C2385,70 2365,150 2400,190 C2415,205 2430,212 2440,215"/>
+      <path d="M2440,230 C2395,280 2375,360 2395,420 C2405,450 2425,470 2440,480"/>
+    </g>
+
+    <!-- big ribbon -->
+    <g class="ribbon">
+      <path d="M-30,300 C-25,312 -13,345 0,369 C13,393 33,424 50,445 C67,466 83,480 100,494 C117,508 133,519 150,529 C167,539 183,548 200,555 C217,562 233,568 250,574 C267,580 283,584 300,588 C317,592 333,596 350,598 C367,600 383,600 400,601 C417,602 433,602 450,601 C467,600 483,599 500,597 C517,595 533,594 550,591 C567,588 583,583 600,579 C617,575 633,571 650,566 C667,561 683,556 700,551 C717,546 733,539 750,534 C767,529 783,524 800,519 C817,514 833,508 850,503 C867,498 883,493 900,489 C917,485 933,483 950,479 C967,475 983,471 1000,467 C1017,463 1033,460 1050,457 C1067,454 1083,450 1100,447 C1117,444 1133,442 1150,440 C1167,438 1183,437 1200,436 C1217,435 1230,435 1250,435 C1270,435 1308,437 1320,437 L1320,478 C1308,483 1270,499 1250,510 C1230,521 1217,532 1200,546 C1183,560 1167,577 1150,596 C1133,615 1117,634 1100,658 C1083,682 1067,714 1050,740 C1033,766 1017,790 1000,814 C983,838 967,861 950,883 C933,905 917,926 900,947 C883,968 867,987 850,1006 C833,1025 817,1045 800,1062 C783,1079 767,1094 750,1109 C733,1124 717,1138 700,1151 C683,1164 667,1174 650,1184 C633,1194 617,1204 600,1214 C583,1224 567,1234 550,1242 C533,1250 517,1257 500,1264 C483,1271 467,1278 450,1284 C433,1290 417,1298 400,1303 C383,1308 367,1312 350,1316 C333,1320 317,1325 300,1328 C283,1331 267,1334 250,1336 C233,1338 217,1341 200,1343 C183,1345 167,1345 150,1346 C133,1347 117,1348 100,1347 C83,1346 67,1344 50,1343 C33,1342 13,1339 0,1338 C-13,1337 -25,1336 -30,1336 Z" fill="var(--pink)"/>
+      <path d="M-30,300 C-25,312 -13,345 0,369 C13,393 33,424 50,445 C67,466 83,480 100,494 C117,508 133,519 150,529 C167,539 183,548 200,555 C217,562 233,568 250,574 C267,580 283,584 300,588 C317,592 333,596 350,598 C367,600 383,600 400,601 C417,602 433,602 450,601 C467,600 483,599 500,597 C517,595 533,594 550,591 C567,588 583,583 600,579 C617,575 633,571 650,566 C667,561 683,556 700,551 C717,546 733,539 750,534 C767,529 783,524 800,519 C817,514 833,508 850,503 C867,498 883,493 900,489 C917,485 933,483 950,479 C967,475 992,469 1000,467 L1000,468 C983,474 933,492 900,504 C867,516 833,526 800,538 C767,550 733,563 700,575 C667,587 633,600 600,612 C567,624 533,637 500,649 C467,661 433,676 400,686 C367,696 325,706 300,711 C275,716 267,715 250,716 C233,717 217,718 200,717 C183,716 167,714 150,712 C133,710 117,709 100,705 C83,701 67,695 50,689 C33,683 13,674 0,668 C-13,662 -25,657 -30,655 Z" fill="var(--pink-deep)"/>
+    </g>
+    <g fill="none" stroke="var(--outline)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path class="outline" d="M-30,300 C-25,312 -13,345 0,369 C13,393 33,424 50,445 C67,466 83,480 100,494 C117,508 133,519 150,529 C167,539 183,548 200,555 C217,562 233,568 250,574 C267,580 283,584 300,588 C317,592 333,596 350,598 C367,600 383,600 400,601 C417,602 433,602 450,601 C467,600 483,599 500,597 C517,595 533,594 550,591 C567,588 583,583 600,579 C617,575 633,571 650,566 C667,561 683,556 700,551 C717,546 733,539 750,534 C767,529 783,524 800,519 C817,514 833,508 850,503 C867,498 883,493 900,489 C917,485 933,483 950,479 C967,475 983,471 1000,467 C1017,463 1033,460 1050,457 C1067,454 1083,450 1100,447 C1117,444 1133,442 1150,440 C1167,438 1183,437 1200,436 C1217,435 1230,435 1250,435 C1270,435 1308,437 1320,437"/>
+      <path class="outline" d="M1320,478 C1308,483 1270,499 1250,510 C1230,521 1217,532 1200,546 C1183,560 1167,577 1150,596 C1133,615 1117,634 1100,658 C1083,682 1067,714 1050,740 C1033,766 1017,790 1000,814 C983,838 967,861 950,883 C933,905 917,926 900,947 C883,968 867,987 850,1006 C833,1025 817,1045 800,1062 C783,1079 767,1094 750,1109 C733,1124 717,1138 700,1151 C683,1164 667,1174 650,1184 C633,1194 617,1204 600,1214 C583,1224 567,1234 550,1242 C533,1250 517,1257 500,1264 C483,1271 467,1278 450,1284 C433,1290 417,1298 400,1303 C383,1308 367,1312 350,1316 C333,1320 317,1325 300,1328 C283,1331 267,1334 250,1336 C233,1338 217,1341 200,1343 C183,1345 167,1345 150,1346 C133,1347 117,1348 100,1347 C83,1346 67,1344 50,1343 C33,1342 13,1339 0,1338 C-13,1337 -25,1336 -30,1336"/>
+    </g>
+
+    <!-- character illustration, same coordinate space as the artwork -->
+    <image class="hero-illustration" href="assets/hero.webp" x="1230" y="240" width="930" height="1124"/>
+    <!-- rising steam from the cup -->
+    <g class="steam" transform="translate(1230 240)" fill="none" stroke="#3a2f2b" stroke-width="3.6" stroke-linecap="round">
+        <path d="M712,214 C699,198 700,184 712,171 C724,157 722,140 709,127"/>
+        <path d="M727,208 C741,191 741,175 729,159 C717,143 719,121 733,102"/>
+        <path d="M742,200 C753,184 751,169 741,157 C732,146 734,130 743,118"/>
+    </g>
+
+    <g class="hero-text">
+      <text class="name" x="80" y="763">ananya</text>
+      <text class="name" x="80" y="801">gupta</text>
+      <text class="title" x="70" y="1010">portfolio.</text>
+      <text class="tagline" x="80" y="1175">BACKEND &amp;</text>
+      <text class="tagline" x="80" y="1206">APPLIED AI</text>
+    </g>
+  </svg>
+  <!-- phone / portrait version of the hero -->
+  <svg class="hero-svg hero-svg--portrait" viewBox="0 0 1000 1560" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Ananya Gupta — Portfolio. Backend and Applied AI.">
+    <g fill="none" stroke="#e08a9b" stroke-width="4" stroke-linecap="round">
+      <path d="M560,-5 C620,40 700,60 780,58 C860,56 930,30 990,-5"/>
+    </g>
+    <g class="ribbon">
+      <path d="M-20,300 C40,250 140,205 254,205 L254,262 C190,264 150,330 170,520 C215,860 560,1150 1020,1330 L1020,1600 L-20,1600 Z" fill="var(--pink)"/>
+      <path d="M-20,300 C40,250 140,205 254,205 L254,226 C150,236 60,300 -20,430 Z" fill="var(--pink-deep)"/>
+    </g>
+    <g fill="none" stroke="var(--outline)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path class="outline" d="M-20,300 C40,250 140,205 254,205"/>
+      <path class="outline" d="M254,262 C190,264 150,330 170,520 C215,860 560,1150 1020,1330"/>
+    </g>
+    <image class="hero-illustration" href="assets/hero.webp" x="215" y="40" width="760" height="918"/>
+    <!-- rising steam from the cup -->
+    <g class="steam" transform="translate(215 40) scale(0.8172)" fill="none" stroke="#3a2f2b" stroke-width="3.6" stroke-linecap="round">
+        <path d="M712,214 C699,198 700,184 712,171 C724,157 722,140 709,127"/>
+        <path d="M727,208 C741,191 741,175 729,159 C717,143 719,121 733,102"/>
+        <path d="M742,200 C753,184 751,169 741,157 C732,146 734,130 743,118"/>
+    </g>
+    <g class="hero-text">
+      <text class="name" x="60" y="1060" style="font-size:52px">ananya</text>
+      <text class="name" x="60" y="1112" style="font-size:52px">gupta</text>
+      <text class="title" x="44" y="1330" style="font-size:196px;letter-spacing:-10px">portfolio.</text>
+      <text class="tagline" x="62" y="1430" style="font-size:36px">BACKEND &amp;</text>
+      <text class="tagline" x="62" y="1474" style="font-size:36px">APPLIED AI</text>
+    </g>
+  </svg>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to about">scroll ↓</a>
+</section>
+
+<!-- ============ 02 · ABOUT / TIMELINE ============ -->
+<section class="about" id="about">
+
+  <div class="about-grid">
+    <div class="about-left">
+      <h2 class="about-name">who am i?</h2>
+      <div class="about-intro">
+        <div class="portrait">
+          <!-- the loose end below the frame; the thread above comes from the yarn ball in the hero (script.js) -->
+          <svg class="portrait-tails draw" viewBox="0 0 602 562" aria-hidden="true">
+            <path class="thread-outline" d="M443,556 C452,592 470,612 455,640 C440,668 402,660 410,632 C418,606 466,618 470,662 C474,708 440,736 404,752 C376,764 360,782 366,806"/>
+            <path class="thread" d="M443,556 C452,592 470,612 455,640 C440,668 402,660 410,632 C418,606 466,618 470,662 C474,708 440,736 404,752 C376,764 360,782 366,806"/>
+          </svg>
+          <img src="assets/ananya.webp" alt="Illustration of Ananya holding a pink ribbon" width="799" height="746" />
+        </div>
+        <div class="bio">
+          <p class="bio-hi">Hi, I'm Ananya!</p>
+          <p>I'm 25, a woman in tech, happily building my way through an industry that never sits still.</p>
+          <p>By profession I'm a <strong>backend engineer</strong>, the one behind the scenes making sure things run smoothly, reliably and at scale. These days I'm also falling for <strong>applied AI</strong>: turning "what if AI could&hellip;" into something real people can actually use. From scalable systems to little AI experiments, there's always something new to figure out, and honestly, that's my favourite part.</p>
+          <p>Tech moves fast, and keeping up is an adventure of its own: learning, unlearning, competing, and carving out my own corner in a space that keeps reinventing itself.</p>
+          <p>Beyond the screen lives my creative side. I sketch, read, write on Medium and find inspiration in everyday things (yes, that's me on the yarn ball).</p>
+          <p class="bio-note">Still growing, still figuring things out, and loving every bit of the journey.</p>
+        </div>
+      </div>
+
+      <h4>Focus</h4>
+      <ul class="chips">
+        <li>Backend Engineering</li><li>Applied AI</li><li>AI Agents &amp; RAG</li><li>Microservices</li><li>Distributed Systems</li><li>System Design</li><li>Performance</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 03 · JOURNEY MAP (education + experience) ============ -->
+<section class="journey" id="journey">
+  <div class="journey-head">
+    <h2 class="section-title">experience <span class="rule"></span></h2>
+    <p class="journey-sub">a map of my journey so far</p>
+  </div>
+  <div class="journey-grid">
+    <div class="map-wrap" id="mapWrap">
+    <svg class="journey-map" viewBox="0 0 600 640" role="img" aria-label="Hand-drawn map of north and central India showing Ananya's journey: Kanpur, then Indore, then Gurugram">
+      <defs>
+        <mask id="routeMask"><path class="route-reveal" d="M474.2,266.8 C440,360 330,385 280,430 C240,468 200,505 152.3,535.4 C80,470 58,380 98,300 C128,238 190,180 236.6,122.1" pathLength="1"/></mask>
+      </defs>
+      <g class="folds"><line x1="200" y1="0" x2="200" y2="640"/><line x1="400" y1="0" x2="400" y2="640"/><line x1="0" y1="320" x2="600" y2="320"/></g>
+      <g class="graticule"><line x1="0" y1="155.2" x2="600" y2="155.2"/><text x="6" y="150.2">28°N</text><line x1="0" y1="299.2" x2="600" y2="299.2"/><text x="6" y="294.2">26°N</text><line x1="0" y1="443.2" x2="600" y2="443.2"/><text x="6" y="438.2">24°N</text><line x1="162.4" y1="0" x2="162.4" y2="640"/><text x="167.4" y="632">76°E</text><line x1="306.4" y1="0" x2="306.4" y2="640"/><text x="311.4" y="632">78°E</text><line x1="450.4" y1="0" x2="450.4" y2="640"/><text x="455.4" y="632">80°E</text></g>
+      <g class="rivers">
+        <path d="M232,18 C240,60 254,92 254,122 C256,162 280,196 306,214 C340,236 372,242 402,262 C442,290 474,310 522,330 C552,342 576,348 606,354"/>
+        <path d="M356,104 C378,148 404,184 424,204 C446,228 462,250 476,268 C496,292 522,312 560,330 C582,340 594,348 606,354"/>
+        <path d="M426,556 C386,568 342,592 300,586 C252,580 220,574 180,578 C130,583 88,592 36,602"/>
+        <text x="312" y="246" transform="rotate(28 312 246)">yamuna</text>
+        <text x="372" y="156" transform="rotate(48 372 156)">ganga</text>
+        <text x="300" y="612">narmada</text>
+      </g>
+      <g class="hills">
+        <path d="M178,172 l9,-14 l9,14 M196,190 l8,-12 l8,12 M166,196 l7,-11 l7,11"/>
+        <path d="M282,540 l9,-13 l9,13 M304,532 l8,-12 l8,12 M326,542 l7,-10 l7,10"/>
+        <text x="198" y="214">aravalli</text><text x="290" y="562">vindhya</text>
+      </g>
+      <g class="towns"><circle cx="147.3" cy="233.7" r="3"/><text x="154.3" y="237.7">jaipur</text><circle cx="307.1" cy="214.2" r="3"/><text x="314.1" y="218.2">agra</text><circle cx="263.9" cy="496.5" r="3"/><text x="270.9" y="500.5">bhopal</text></g>
+      <g class="houses"><g transform="translate(174.6 124.1) scale(0.9)"><path d="M0,0 v-9 l6,-6 l6,6 v9 Z M16,0 v-13 l5,-7 l5,7 v13 Z M30,0 v-7 l4,-4 l4,4 v7 Z"/><path d="M4,0 v-4 h3 v4 M20,-7 h3 v3 h-3 Z"/></g><g transform="translate(494.2 296.8) scale(0.9)"><path d="M0,0 v-9 l6,-6 l6,6 v9 Z M16,0 v-13 l5,-7 l5,7 v13 Z M30,0 v-7 l4,-4 l4,4 v7 Z"/><path d="M4,0 v-4 h3 v4 M20,-7 h3 v3 h-3 Z"/></g><g transform="translate(168.3 563.4) scale(0.9)"><path d="M0,0 v-9 l6,-6 l6,6 v9 Z M16,0 v-13 l5,-7 l5,7 v13 Z M30,0 v-7 l4,-4 l4,4 v7 Z"/><path d="M4,0 v-4 h3 v4 M20,-7 h3 v3 h-3 Z"/></g></g>
+      <path class="route" d="M474.2,266.8 C440,360 330,385 280,430 C240,468 200,505 152.3,535.4 C80,470 58,380 98,300 C128,238 190,180 236.6,122.1" mask="url(#routeMask)"/>
+      <g class="compass" transform="translate(540 92)">
+        <circle r="30"/><circle r="22" class="inner"/>
+        <path d="M0,-38 L6,0 L0,38 L-6,0 Z M-38,0 L0,6 L38,0 L0,-6 Z" class="star"/>
+        <path d="M0,-38 L6,0 L-6,0 Z" class="north"/>
+        <text y="-44">N</text>
+      </g>
+      <g class="scalebar" transform="translate(444 618)"><path d="M0,0 h65 M0,-5 v10 M32,-4 v8 M65,-5 v10"/><text x="72" y="4">100 km</text></g>
+      <g class="labels">
+        <text x="492.2" y="254.8">kanpur, u.p.</text><text class="yr" x="492.2" y="272.8">2016 – 18</text>
+        <text x="172.3" y="525.4">indore, m.p.</text><text class="yr" x="172.3" y="543.4">2019 – 23</text>
+        <text x="258.6" y="108.1">gurugram</text><text class="yr" x="258.6" y="126.1">2023 – now · you are here</text>
+      </g>
+      
+      <g class="pin" data-stop="0" transform="translate(474.2 266.8)" tabindex="0" role="button">
+        
+        <ellipse class="pin-shadow" rx="9" ry="3"/>
+        <g class="pin-body"><path d="M0,0 C-3,-9 -14,-16 -14,-28 A14,14 0 1 1 14,-28 C14,-16 3,-9 0,0Z"/><circle cy="-28" r="8.5" class="pin-hole"/><text y="-24.5" class="pin-num">1</text></g>
+      </g>
+      <g class="pin" data-stop="1" transform="translate(152.3 535.4)" tabindex="0" role="button">
+        
+        <ellipse class="pin-shadow" rx="9" ry="3"/>
+        <g class="pin-body"><path d="M0,0 C-3,-9 -14,-16 -14,-28 A14,14 0 1 1 14,-28 C14,-16 3,-9 0,0Z"/><circle cy="-28" r="8.5" class="pin-hole"/><text y="-24.5" class="pin-num">2</text></g>
+      </g>
+      <g class="pin pin--now" data-stop="2" transform="translate(236.6 122.1)" tabindex="0" role="button">
+        <circle class="pulse" r="10"/>
+        <ellipse class="pin-shadow" rx="9" ry="3"/>
+        <g class="pin-body"><path d="M0,0 C-3,-9 -14,-16 -14,-28 A14,14 0 1 1 14,-28 C14,-16 3,-9 0,0Z"/><circle cy="-28" r="8.5" class="pin-hole"/><text y="-24.5" class="pin-num">3</text></g>
+      </g>
+    </svg>
+      <article class="stop-card" id="stopCard" aria-live="polite"></article>
+    </div>
+    <aside class="journey-side">
+      <p class="hint map-hint">hover over a pin to read that chapter</p>
+      <ol class="stops" id="stopList"></ol>
+      <div class="award" aria-label="Recognition">
+        <div class="award-stamp">
+          <span class="stamp-top">recognition</span>
+          <strong>TOP 10</strong>
+          <span class="stamp-of">out of 150 teams</span>
+          <span class="stamp-what">GoDaddy Inclusive Innovation Hackathon</span>
+          <span class="stamp-for">for Saheli AI</span>
+        </div>
+        <span class="postmark">2026</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 04 · SKILLS BOX ============ -->
+<section class="skills" id="skills">
+  <div class="skills-head">
+    <h2 class="section-title">skills <span class="rule"></span></h2>
+    <p class="hint">hover over (or tap) the box to unpack it. You can drag the skills around.</p>
+  </div>
+
+  <div class="arena" id="arena">
+    <div class="chip-layer" id="chipLayer"></div>
+    <button class="box" id="box" aria-label="Open the skills box" aria-expanded="false">
+      <span class="flap flap-l"></span>
+      <span class="flap flap-r"></span>
+      <span class="box-front">
+        <span class="tape"></span>
+        <span class="stamp">FRAGILE<br/><small>handle with code</small></span>
+        <span class="label">SKILLS · 50+</span>
+      </span>
+    </button>
+    <button class="repack" id="repack" hidden>pack it back ↺</button>
+  </div>
+</section>
+
+<!-- ============ 05 · PROJECTS ============ -->
+<section class="projects" id="projects">
+  <svg class="corner-thread" viewBox="0 0 120 260" aria-hidden="true">
+    <path d="M-10 0 C 30 40, 10 90, 25 110 C 40 130, 70 110, 55 92 C 40 76, 10 110, 40 160 C 60 195, 90 220, 100 260"/>
+  </svg>
+  <h2 class="section-title">projects <span class="rule"></span></h2>
+  <p class="hint projects-hint">pick a folder to read the notes inside</p>
+  <div class="folders" id="projectGrid"></div>
+</section>
+
+<dialog class="notebook" id="projectDialog" aria-label="Project notes">
+  <div class="nb-spiral" aria-hidden="true"></div>
+  <button class="close" id="dialogClose" aria-label="Close">×</button>
+  <div class="nb-page" id="dialogBody"></div>
+</dialog>
+
+<!-- ============ 06 · BLOG ============ -->
+<section class="blog" id="blog">
+  <h2 class="section-title">blog <span class="rule"></span></h2>
+  <div class="newspaper">
+    <header class="masthead">
+      <div class="mh-top"><span>vol. 1</span><span>gurugram edition</span><span id="paperDate"></span></div>
+      <h3 class="mh-title">The Daily Thread</h3>
+      <div class="mh-sub"><span>notes, stories &amp; lessons by Ananya Gupta</span><span>as published on Medium</span></div>
+    </header>
+    <div class="paper-grid" id="blogGrid"></div>
+    <div class="paper-foot">
+      <span>more stories are on the way. Follow along for the next edition.</span>
+      <a href="https://medium.com/@ananya.gta" target="_blank" rel="noopener">read everything on Medium →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 · CONNECT ============ -->
+<section class="connect" id="connect">
+  <p class="signature">Ananya's Portfolio · 2026 <span class="rule"></span></p>
+  <div class="connect-text">
+    <h2 class="connect-title">let's connect</h2>
+    <ul class="contact-list">
+      <li><b>Email:</b> <a href="mailto:ananyagupta.dev@gmail.com">ananyagupta.dev@gmail.com</a></li>
+      <li><b>Phone:</b> <a href="tel:+916387469480">+91 63874 69480</a></li>
+      <li><b>Location:</b> Gurugram, India</li>
+    </ul>
+    <ul class="socials" aria-label="Find me online">
+      <li><a href="https://www.linkedin.com/in/ananya-gupta-1902/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8c0-14.3 5.7-27.9 15.8-38S39.6 0 53.8 0s27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3M447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></svg><span>LinkedIn</span></a></li>
+      <li><a href="https://github.com/ananya-gta" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></li>
+      <li><a href="https://leetcode.com/ananya19" target="_blank" rel="noopener" aria-label="LeetCode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.483 0a1.37 1.37 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.3 5.3 0 0 0-1.209 2.104 5 5 0 0 0-.125.513 5.5 5.5 0 0 0 .062 2.362 6 6 0 0 0 .349 1.017 5.9 5.9 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.38 1.38 0 0 0-1.951-.003l-2.396 2.392a3.02 3.02 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.7 2.7 0 0 1 .066-.523 2.55 2.55 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0m-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg><span>LeetCode</span></a></li>
+      <li><a href="https://medium.com/@ananya.gta" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6.8" cy="12" rx="6.8" ry="6.8"/><ellipse cx="17.4" cy="12" rx="3.4" ry="6.3"/><ellipse cx="22.4" cy="12" rx="1.3" ry="5.7"/></svg><span>Medium</span></a></li>
+    </ul>
+    <p class="thanks">Thank you for viewing this portfolio.<br/>I look forward to bringing my craft to your team.</p>
+  </div>
+  <!-- phone: the cord stretches from the top of the section and always ends exactly at the handset -->
+  <div class="phone" aria-hidden="true">
+    <svg class="cord" viewBox="0 0 200 1000" preserveAspectRatio="none">
+      <path class="thread-outline" vector-effect="non-scaling-stroke" d="M120,-10 C100,80 170,140 150,220 C135,280 90,300 105,350 C118,392 160,380 150,350 C140,320 95,350 100,420 C105,500 190,520 180,600 C172,660 110,650 105,620 C100,585 150,580 160,630 C172,700 135,770 140,850 C144,920 149,960 149,1000"/>
+      <path class="thread" vector-effect="non-scaling-stroke" d="M120,-10 C100,80 170,140 150,220 C135,280 90,300 105,350 C118,392 160,380 150,350 C140,320 95,350 100,420 C105,500 190,520 180,600 C172,660 110,650 105,620 C100,585 150,580 160,630 C172,700 135,770 140,850 C144,920 149,960 149,1000"/>
+    </svg>
+    <svg class="handset" viewBox="-130 0 175 360">
+      <g transform="rotate(8)">
+        <path d="M-40 10 C -70 10, -80 40, -70 70 C -62 92, -40 95, -30 85 L -22 90 C -20 160, -18 230, -25 260 C -40 260, -70 270, -72 300 C -74 340, -40 350, -10 340 C 20 330, 30 300, 25 270 C 18 200, 18 120, 25 60 C 30 30, 10 5, -40 10 Z"/>
+        <ellipse cx="-48" cy="48" rx="16" ry="20"/>
+        <ellipse cx="-40" cy="305" rx="18" ry="22"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <p class="foot-logo">ananya<span>.</span></p>
+  <p class="foot-copy">© <span id="year">2026</span> Ananya Gupta. All rights reserved.</p>
+  <p class="foot-made">designed &amp; built by me, one thread at a time</p>
+  <a href="#top" class="foot-top">back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
